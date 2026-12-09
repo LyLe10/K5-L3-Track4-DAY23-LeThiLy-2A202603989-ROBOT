@@ -1,0 +1,15 @@
+time,command,solution_sha,outcome
+2026-12-09T12:08:41+07:00,predict A,19667fc307ff,ok
+2026-12-09T12:11:18+07:00,A,19667fc307ff,ok; lần 1; chọn q 2.4 · r 0.03
+2026-12-09T12:27:08+07:00,predict B,0b6f14ef4c7e,ok
+2026-12-09T12:30:35+07:00,B,0b6f14ef4c7e,ok; lần 1; chọn + bù chuyển động camera
+2026-12-09T12:40:07+07:00,predict C,0b6f14ef4c7e,ok
+2026-12-09T12:41:38+07:00,C,0b6f14ef4c7e,ok; lần 1; chọn n_init 1 · max_age 30
+2026-12-09T17:05:10+07:00,diagnose tuning,0b6f14ef4c7e,ok; cấu hình C
+2026-12-09T17:13:32+07:00,view tuning0,0b6f14ef4c7e,ok
+2026-12-09T17:30:51+07:00,predict D,a806e7f3a020,ok
+2026-12-09T17:33:00+07:00,D,a806e7f3a020,ok; tuning; app-only
+2026-12-09T17:34:06+07:00,D,a806e7f3a020,ok; tuning; reid-60
+2026-12-09T17:35:09+07:00,D,a806e7f3a020,ok; tuning; reid-120
+2026-12-09T17:36:18+07:00,D,a806e7f3a020,ok; tuning; reid-240
+2026-12-09T17:43:06+07:00,D --final,a806e7f3a020,ok; reid-240
